@@ -1,0 +1,28 @@
+body {
+    background-color: rgba(0, 225, 255, 0.74);
+}
+.deneme {
+    background-color: yellow;
+}
+table{
+  border: 1px solid black;
+  background-color: blue;
+  width: 60%;
+}
+th,td{
+   color: red;
+   border: 1px solid black;
+}
+.denme2{
+    background-color: black;
+}
+.recep{
+    border: 1px solid black;
+    background-color: aliceblue;
+    width: 60%;
+}
+
+
+
+    
+
